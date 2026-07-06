@@ -216,3 +216,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Data_Fusion project ---
+# Local KITTI dataset and trained weights are not committed.
+data/
+checkpoints/
+# Figure masters (large PNGs); regenerate with the article scripts. The web
+# .jpg exports under article/figures/ are kept so the article can be published.
+assets/**/*.png
+/article
